@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Retiro 2026</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+
+background-image:url("fundo.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+.container{
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:15px;
+}
+
+h1{
+font-size:45px;
+margin-bottom:20px;
+}
+
+#contador{
+font-size:35px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🔥 Retiro de Jovens 2026</h1>
+
+<div id="contador"></div>
+
+</div>
+
+<script>
+
+var data = new Date("Mar 20, 2026 20:00:00").getTime();
+
+setInterval(function(){
+
+var agora = new Date().getTime();
+var tempo = data - agora;
+
+var dias = Math.floor(tempo / (1000*60*60*24));
+var horas = Math.floor((tempo % (1000*60*60*24)) / (1000*60*60));
+var minutos = Math.floor((tempo % (1000*60*60)) / (1000*60));
+
+document.getElementById("contador").innerHTML =
+dias + " dias " + horas + " horas " + minutos + " minutos";
+
+},1000);
+
+</script>
+
+</body>
+
+</html>
